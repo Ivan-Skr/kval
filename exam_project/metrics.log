@@ -1,0 +1,8 @@
+=== METRICS ===
+Total requests: 5
+2xx: 2, 4xx: 2, 5xx: 0
+===============
+=== METRICS ===
+Total requests: 10
+2xx: 6, 4xx: 2, 5xx: 0
+===============
